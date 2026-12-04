@@ -270,7 +270,7 @@ fun DeviceUnreachable() {
                 Spacer(Modifier.height(24.dp))
 
                 Text(
-                    "MOIST Device\nunreachable",
+                    "Device\nunreachable",
                     color = PrimaryText,
                     fontSize = 27.sp,
                     fontWeight = FontWeight.Bold,
