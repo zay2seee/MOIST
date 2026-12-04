@@ -1,0 +1,24 @@
+
+# Android Studio
+*.iml
+.idea/
+
+# Gradle
+.gradle/
+**/build/
+
+# Local machine configuration
+local.properties
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+*.apk
+*.aab
+/captures/
+
+# Operating system
+.DS_Store
+Thumbs.db

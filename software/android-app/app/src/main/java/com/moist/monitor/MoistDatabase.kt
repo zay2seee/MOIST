@@ -1,0 +1,14 @@
+package com.moist.monitor
+
+import androidx.room.Database
+import androidx.room.RoomDatabase
+
+@Database(
+    entities = [SensorReading::class],
+    version = 1,
+    exportSchema = false
+)
+abstract class MoistDatabase : RoomDatabase() {
+
+    abstract fun sensorReadingDao(): SensorReadingDao
+}
